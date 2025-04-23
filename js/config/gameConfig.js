@@ -9,7 +9,7 @@ export const CONFIG = {
     
     // Player settings
     PLAYER: {
-        SPEED: 5,
+        SPEED: 50, 
         MAX_ENERGY: 100,
         ENERGY_REGEN_RATE: 0.5,
         ENERGY_DECAY_RATE: 0.2,
@@ -20,7 +20,7 @@ export const CONFIG = {
     // Egg settings
     EGG: {
         MAX_HEALTH: 100,
-        WEIGHT_FACTOR: 0.8, // Slows player by this percentage
+        WEIGHT_FACTOR: 0.8, 
         SIZE: 25
     },
     
@@ -28,13 +28,13 @@ export const CONFIG = {
     RESOURCES: {
         SKY_SHARD: {
             ENERGY_VALUE: 25,
-            SPAWN_RATE: 2000, // ms
+            SPAWN_RATE: 2000, 
             MAX_ON_MAP: 10,
             SIZE: 20
         },
         EARTH_BLOOM: {
             ENERGY_VALUE: 15,
-            SPAWN_RATE: 1500, // ms
+            SPAWN_RATE: 1500, 
             MAX_ON_MAP: 15,
             SIZE: 18
         }
@@ -44,15 +44,15 @@ export const CONFIG = {
     ABILITIES: {
         INFUSED_BURST: {
             ENERGY_COST: 30,
-            COOLDOWN: 2000, // ms
-            DURATION: 500, // ms
+            COOLDOWN: 2000, 
+            DURATION: 500, 
             SPEED_MULTIPLIER: 2.5
         },
         RESONANCE_AEGIS: {
             ENERGY_COST: 40,
-            COOLDOWN: 5000, // ms
-            DURATION: 3000, // ms
-            DAMAGE_REDUCTION: 0.8 // 80% damage reduction
+            COOLDOWN: 5000, 
+            DURATION: 3000, 
+            DAMAGE_REDUCTION: 0.8 
         }
     },
     
@@ -65,9 +65,9 @@ export const CONFIG = {
     
     // UI settings
     UI: {
-        ENERGY_BAR_UPDATE_SPEED: 0.3, // seconds
-        RESOURCE_COUNTER_ANIMATION_SPEED: 0.2, // seconds
-        EGG_HEALTH_UPDATE_SPEED: 0.3 // seconds
+        ENERGY_BAR_UPDATE_SPEED: 0.3, 
+        RESOURCE_COUNTER_ANIMATION_SPEED: 0.2, 
+        EGG_HEALTH_UPDATE_SPEED: 0.3 
     },
     
     // Colors
@@ -82,4 +82,3 @@ export const CONFIG = {
         BURST_TRAIL: 'rgba(138, 233, 255, 0.3)'
     }
 };
-
